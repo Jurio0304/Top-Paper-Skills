@@ -19,6 +19,8 @@ Recover the current implementation and strongest comparable result. Trace one ex
 
 For a **new main method figure**, follow the [Figure 1 workflow](references/method-figures.md). **Discuss the design with the author before writing any image prompt or generating images.** The lead traces the research idea, offers meaningful choices, asks open questions and brings [inspected paper figures](references/method-figure-styles.md) for selection. Recommend up to three references. Wait for the author's decisions and resolve missing materials. Then give each independent designer a fresh context and one complete Figure 1 to draw with `imagegen` (three alternatives by default). The lead reviews the images and recommends one.
 
+Use **English only** for every method-figure prompt, including edits, retries and prompts delivered without rendering. Discuss the figure in the author's language.
+
 Respect requests for planning, critique, a prompt alone, a local edit or an editable PowerPoint. Keep measurements in the [data plotting workflow](references/result-figures.md).
 
 ## Choose the working stage

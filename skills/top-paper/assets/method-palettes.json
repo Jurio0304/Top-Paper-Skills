@@ -1,0 +1,52 @@
+[
+  {
+    "id": "P1", "name": "SARMAE", "source": "CVPR 2026 · Fig. 3",
+    "url": "https://arxiv.org/pdf/2512.16635#page=5",
+    "colors": ["#F2AA84", "#A5DCE0", "#D6ED8B", "#B5B2F8", "#F6DFB0"]
+  },
+  {
+    "id": "P2", "name": "Earth2Ocean", "source": "CVPR 2026 · Fig. 4",
+    "url": "https://arxiv.org/pdf/2511.07923#page=4",
+    "colors": ["#91ACE0", "#FEE695", "#EF949E", "#ACD78E", "#7DDFD6"]
+  },
+  {
+    "id": "P3", "name": "FoldMoE", "source": "ACL 2025 · Fig. 6",
+    "url": "https://aclanthology.org/2025.acl-long.186.pdf#page=5",
+    "colors": ["#FFB570", "#9AC7BF", "#CDA2BE", "#DAE8FC"]
+  },
+  {
+    "id": "P4", "name": "CoMo", "source": "CVPR 2026 · Fig. 1",
+    "url": "https://arxiv.org/pdf/2505.17006#page=3",
+    "colors": ["#E16666", "#6D9EEB", "#70AD47", "#8E7CC3", "#FFDF99"]
+  },
+  {
+    "id": "P5", "name": "POYO", "source": "NeurIPS 2023 · Fig. 1",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/8ca113d122584f12a6727341aaf58887-Paper-Conference.pdf#page=3",
+    "colors": ["#A1A8E3", "#A1E3B0", "#FBD6D5", "#F9F1CA", "#D8D1F4", "#D3E3F1"]
+  },
+  {
+    "id": "P6", "name": "Cat-MoD", "source": "ACL 2026 · Fig. 4",
+    "url": "https://aclanthology.org/2026.acl-long.1213.pdf#page=4",
+    "colors": ["#9DC3E6", "#F4B183", "#C5E0B4", "#FFE699", "#F6DADA", "#F9E4CB"]
+  },
+  {
+    "id": "P7", "name": "Transformer", "source": "NIPS 2017 · Fig. 1",
+    "url": "https://papers.nips.cc/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf#page=3",
+    "colors": ["#C2E8F7", "#FFE2BB", "#CCE7CF", "#FCE0E1", "#F2F4C1", "#DBDFEF"]
+  },
+  {
+    "id": "L1", "name": "Antique", "source": "CARTOColors · selection",
+    "url": "https://github.com/CartoDB/CartoColor/blob/master/src/carto.ts#L505",
+    "colors": ["#526A83", "#D9AF6B", "#68855C", "#AF6458", "#855C75", "#467378"]
+  },
+  {
+    "id": "L2", "name": "Safe", "source": "CARTOColors · selection",
+    "url": "https://github.com/CartoDB/CartoColor/blob/master/src/carto.ts#L813",
+    "colors": ["#88CCEE", "#CC6677", "#DDCC77", "#117733", "#332288", "#AA4499"]
+  },
+  {
+    "id": "L3", "name": "Pastel", "source": "CARTOColors · selection",
+    "url": "https://github.com/CartoDB/CartoColor/blob/master/src/carto.ts#L659",
+    "colors": ["#F6CF71", "#9EB9F3", "#FE88B1", "#87C55F", "#DCB0F2", "#66C5CC"]
+  }
+]

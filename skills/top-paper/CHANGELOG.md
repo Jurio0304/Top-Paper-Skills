@@ -1,5 +1,23 @@
 # Changelog
 
+## v1.1.0
+
+2026-12-26
+
+**Method figure palettes and English prompts**
+
+- Once the design is clear, compare two or three options from [10 multicolor palettes](https://github.com/Jurio0304/Top-Paper-Skills/blob/v1.1.0/skills/top-paper/assets/method-palettes.png). Seven come from individual paper figures and three from CARTOColors. The offline preview shows the same matrix and feature groups in each palette.
+- For color-only edits, keep the approved layout, matrix values, equations, labels and connections. Use consistent colors to track the same groups across views.
+- Discuss the figure in your language. All prompts sent to the image model use English, including edits and retries.
+
+---
+
+**方法图配色与英文绘图提示词**
+
+- 先确定方法表达和构图，再按需从 [10 套多色调色盘](https://github.com/Jurio0304/Top-Paper-Skills/blob/v1.1.0/skills/top-paper/references/method-palettes.md)中选两三套对比。7 套取自论文原图，3 套选自 CARTOColors。离线预览工具可用同一组矩阵和特征块展示配色效果。
+- 只换色时保留已确认的布局、矩阵数值、公式、标注和连线。同一组对象在不同视图中沿用同一种颜色，方便读者追踪对应关系。
+- 讨论沿用你的语言，发给绘图模型的首稿、修图和重试提示词全部使用英文。
+
 ## v1.0.0
 
 2026-12-26

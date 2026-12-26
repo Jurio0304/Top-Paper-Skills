@@ -119,6 +119,8 @@ Codex checks your central claim against the code, active configuration and resul
 
 By default, Codex searches the [paper figure gallery](https://topconf-paper-figure-gallery.cn/) for similar mechanisms in your field and others. It checks the figures against the original papers and shows them to you. You can skip references or pick a few (ideally up to three) for layout, the depiction of a key operation or color.
 
+Once the composition is clear, you can compare two or three [multicolor palettes](skills/top-paper/assets/method-palettes.png) in the same discussion. The [palette guide](skills/top-paper/references/method-palettes.md) links to the original figures and public libraries. Recoloring preserves the layout, matrices and scientific detail. Discussion stays in your language. All image prompts, including edits and retries, use English only.
+
 Once you agree on the design and the materials are ready, each design subagent works in a fresh context to develop its own composition, write the prompt and draw a complete Figure 1 with `imagegen`. You get **three alternatives** by default and can request a different number. Back in the main conversation, Codex reviews each version for scientific accuracy and visual appeal, explains its recommendation and can rebuild your choice as an editable PowerPoint slide.
 
 [Method figure workflow](skills/top-paper/references/method-figures.md) · [Choosing references and discussing the design](skills/top-paper/references/method-figure-styles.md) · [Editable PowerPoint example](examples/learning-with-depth/README.md)

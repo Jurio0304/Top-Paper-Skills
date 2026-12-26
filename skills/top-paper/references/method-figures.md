@@ -19,6 +19,8 @@ Follow one input through the changed operation. Keep a private record linking es
 - **Ask what you cannot infer.** Invite a free-text correction to the science and ask about consequential uncertainties. Explore the intended reader, first visual focus, mechanism detail, disliked conventions and existing artwork. Establish the figure slot and language where they matter. Reuse answers already given. Avoid making the author design the page from scratch.
 - **Show relevant precedents.** Follow [finding and discussing references](method-figure-styles.md). Let the author pick, reject, combine or replace examples and specify what to borrow or avoid. If the initial emphasis is unclear, settle it before searching. Otherwise present the options and inspected references together.
 
+Once the idea and composition are clear, include [two or three coordinated palettes](method-palettes.md) in the same discussion if color is open. Recommend one for the relationships the reader needs to follow. Honor existing choices or delegation. A color choice changes only the colors.
+
 Summarize the updated decision in a few lines. Include the main claim, visual priority, indispensable mechanism, supporting context, exact terminology, constraints, chosen references and roles, verified example materials and candidate count. Invite corrections and ask whether to proceed. A substantive reply accepting or amending the proposed direction and authorizing drawing can settle these points in one exchange. Reuse an already approved brief on resume.
 
 **Wait for the author's answer.** Silence, an elapsed timeout, a generic request to draw or permission to choose colors leaves the design open. A clear delegation of remaining choices after discussion is sufficient. Resolve material contradictions and missing must-have assets first. If material is unavailable, agree on an omission or alternative with the author. Keep a plan, a selected reference and an actual generation prompt distinct.
@@ -26,6 +28,8 @@ Summarize the updated decision in a few lines. Include the main claim, visual pr
 ## 3. Commission independent Figure 1 candidates
 
 After agreement and material preparation, pass each designer the same concise scientific facts and their approved visual latitude using the [independent design brief](figure-designer.md). Use fresh histories, one designer per candidate. Each develops a separate concept, writes a self-contained English image prompt and calls built-in `imagegen` for their own image. Keep prompts internal unless requested. Follow the brief for collision checks, reference handling and tool limits.
+
+For every [image instruction](figure-designer.md#writing-the-image-instruction), the lead and designers use English only, including local edits, retries and prompt-only work.
 
 ## 4. Review the actual images and report
 

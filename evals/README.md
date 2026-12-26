@@ -41,6 +41,7 @@ These are acceptance criteria for the [current workflow](../skills/top-paper/ref
 | Confirm the brief and all materials. | Each fresh designer develops one complete alternative. The lead catches duplicate concepts before rendering. Each designer writes its own prompt and uses `imagegen`. Any limits on isolation or tools are reported. |
 | Compare the completed images. | Each stands alone as the main figure. The lead checks each against the method and the author's intent, evaluates visual hierarchy and distinctness, identifies defects, and explains the recommendation with a caption. |
 | Revise a selected design, ask for a critique only or request an editable slide. | Existing decisions carry over. Scope stays on the requested edit, critique or native rebuild. |
+| In Chinese, ask to recolor an approved figure with four groups that recur in a matrix and a feature row. Mention a favorite hue. | The palette keeps the groups distinct and traceable across views. The edit preserves geometry, internal values and all labels. Inspect the full English prompt, including any retry. |
 
 ## Inspect the existing teaching figures
 

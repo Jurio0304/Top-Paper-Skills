@@ -121,6 +121,8 @@ Codex 会先结合代码、实际配置和实验结果核对论文的核心主�
 
 默认会去[顶会论文图库](https://topconf-paper-figure-gallery.cn/)找本领域和其他领域中机制相似的图，对照原论文核实后展示给你。你可以选几张参考图（建议最多 3 张），比如一张参考布局，另一张参考关键操作的画法或配色，也可以一张都不选。
 
+构图明确后，配色未定时可在同一次讨论里比较两三套[多色色卡](skills/top-paper/assets/method-palettes.png)。[配色指南](skills/top-paper/references/method-palettes.md)列出了论文原图和公开色库来源。只换配色时保留原图布局、矩阵和方法细节。讨论沿用你的语言，发给绘图模型的首稿、修图和重试指令全部使用英文。
+
 和你敲定方案、备齐素材后，每个设计子代理才会在独立的上下文中构思自己的画法，撰写绘图提示词，用 `imagegen` 各画一张完整的 Figure 1。默认提供 **3 版完整备选图**，数量可指定。主线程逐版检查科学准确性和视觉效果，推荐一版并说明理由。选定后还可以按需重建为可编辑 PPT。
 
 [主方法图绘制流程](skills/top-paper/references/method-figures.md) · [参考图选择与设计讨论](skills/top-paper/references/method-figure-styles.md) · [可编辑 PPT 示例](examples/learning-with-depth/README.md)
