@@ -2,7 +2,7 @@
 
 [方法图 PPTX](method.pptx) · [方法图 PDF](method.pdf) · [数据 CSV](results.csv) · [结果图 SVG](results.svg) · [结果图 PDF](results.pdf)
 
-**This is a fictional teaching project.** The task, model behavior and counts were constructed to demonstrate the workflow. The method slide was built directly with editable PowerPoint objects. The [image prompt](../../skills/top-paper/assets/figure-prompts.md) shows how to explore another composition in ChatGPT. No actual experiment or image-model run is claimed for this example.
+**This is a fictional teaching project.** The task, model behavior and counts are synthetic. Figure 1 was built directly with editable PowerPoint objects. Figure 2 uses the counts in [results.csv](results.csv). No experiment or image generation was run for this example.
 
 ## What belongs in the introduction?
 
@@ -29,6 +29,16 @@ The design supports an input constraint. Improved accuracy needs a baseline. Exp
 **绘图决策**　把训练和部署上下对齐。两行学生模型位置相同，读者可以直接对照部署时消失的部分。图标表示两类概率的示意分布，不对应测量值。教师只提供监督，避免误画成深度特征直接进入学生。
 
 **Edit the example.** Open [method.pptx](method.pptx) and select a label inside its group. The text, drawings and arrows are native objects. The [PDF](method.pdf) and [PNG](method.png) are exports. Check arrow endpoints after moving a block. Automatic reattachment after moving grouped nodes has not been tested.
+
+### Draw a method figure from your own repository
+
+Open your research repository in Codex and ask for the images directly. Include the target venue and column width if you know them.
+
+> $top-paper Trace the active configuration and code in my repository. Use `imagegen` to draw three distinct versions of the same method for my field and target venue. Keep the inputs, operations and dependencies consistent. Check each image against the code, recommend one for the paper and write its caption.
+
+**如何选图**　默认会得到 3 张独立图片。看完整计算路径时，可以选流程总览。想解释某个算子时，可以选局部放大图。训练和推理使用不同信息时，可以把两条路径对齐，像上图一样突出部署时保留的输入。选定一版后，可按需让助手用原生对象重建可编辑 PPT。
+
+[Method figure workflow](../../skills/top-paper/references/method-figures.md) · [Styles by field and venue](../../skills/top-paper/references/method-figure-styles.md) · [中文出图与修改示例](../../skills/top-paper/assets/figure-prompts.md)
 
 ## Which experiment distinguishes the explanations?
 
@@ -64,8 +74,8 @@ For the shuffle, permute targets within each class without replacement or self-p
 - **为什么不能直接平均 6 和 1？** 分组大小不同。弱光多对 24 张，日光多对 6 张，合计多对 30 张，除以 1,000 得到 3.0 个百分点。
 - **能否据此断言学生学会了几何结构？** 这组计数支持描述配对条件下的差异。验证表征内容还需专门的诊断，验证分组效应的稳定性还需独立重复和相应的统计分析。
 
-## Reproduce the plotting decision
+## Reproduce Figure 2 from the counts
 
 > $top-paper Read only [results.csv](results.csv). Derive pooled accuracy from the counts. Put the three absolute rates in an aligned dot plot. In a second panel show paired depth minus within-class shuffle in both lighting groups and overall, using a common zero baseline. Preserve the sample sizes and the synthetic-data label. Deliver a caption, PDF, editable SVG and PNG preview.
 
-[Method figure guide](../../skills/top-paper/references/method-figures.md) · [Result figure guide](../../skills/top-paper/references/result-figures.md) · [Back to the project](../../README.md)
+[Result figure guide](../../skills/top-paper/references/result-figures.md) · [Back to the project](../../README.md)

@@ -12,7 +12,7 @@ For a new overview, architecture or mechanism figure, generate **three independe
 
 Choose [compositions for the audience and field](method-figure-styles.md). Use the target slot's aspect ratio, manuscript language and approved visual references. Keep the scientific claim, labels, input availability and dependencies fixed. A reference may supply layout or appearance. Only verified method evidence can supply a new connection.
 
-Use Codex `imagegen` with the built-in `image_gen` tool, **one call per candidate**. Compose each request internally from the shared facts, its own reading order and visual treatment, verbatim labels, line meanings and forbidden connections. Request one complete, stand-alone figure per call. A figure can contain several panels. Keep alternative designs in separate files. Proceed directly to images without a prompt handoff, browser step or style approval unless requested.
+Use Codex `imagegen` with the built-in `image_gen` tool, **one call per candidate**. Compose each request internally from the shared facts, its own reading order and visual treatment, verbatim labels, line meanings and forbidden connections. Request one complete, stand-alone figure per call. A figure can contain several panels. Keep alternative designs in separate files. Generate the images directly unless the author asks to review the plan first.
 
 Send only permitted schematic content. Keep source paths, private code, identifiers and raw participant records local. Preserve original observations in evidence panels. Reserve space for real scans, traces, examples or [data plots](result-figures.md) and place the verified originals during assembly. Never generate measurements or plausible substitutes for observed evidence.
 
