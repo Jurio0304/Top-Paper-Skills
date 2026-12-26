@@ -1,11 +1,17 @@
 ---
 name: top-paper
-description: Turn research code, methods and results into a paper. Use for motivation and novelty, experiment design, bilingual drafting, collaborative Figure 1 design, independent method diagrams with imagegen, editable PowerPoint figures, data plots, appendices, editing and pre-submission review. 适用于提炼论文动机和核心思想、与作者讨论主方法图、选参考图、多风格架构图绘制、可编辑 PPT、结果绘图、双语写作和投稿返修。
+description: Turn research code, methods and results into a paper. Use for motivation and novelty, experiment design, bilingual drafting, collaborative Figure 1 design, independent method diagrams with imagegen, editable PowerPoint figures, data plots, appendices, editing and pre-submission review. 适用于提炼论文动机和核心思想、与作者讨论主方法图、选参考图、多风格架构图绘制、可编辑 PPT、结果绘图、双语写作和投稿返修。也可检查和升级已安装的 Top-Paper-Skills。
 ---
 
 # Top Paper
 
 Start with what the author wants to decide or deliver **this turn**. For a local edit, read the passage and its dependencies and return the edit. For a handoff, give the next writer the material needed to work offline. For a paper in progress, recover the current version and resume at the first unresolved decision. Use the author's language for discussion and the requested manuscript language for copy.
+
+## Skill updates
+
+For an explicit version check or upgrade of `top-paper`, follow the [update guide](references/updates.md). A check alone never installs anything.
+
+On ordinary use, the lead assistant runs `python3 -B scripts/check_update.py` from this skill's directory when local execution, network access and a separate note are allowed. Skip this check in subagents, offline sessions and output-only tasks. The script handles the seven-day interval. If it reports an update, add one line outside the author's text with both versions, the release link and an invitation to reply “Update top-paper” in the user's language. Skip failures silently and continue the task without requesting extra access for reminders.
 
 ## When the author brings a working project
 

@@ -6,7 +6,7 @@
 
 <p align="center"><strong>我把与 AI 协作完成科研论文的大量工作流案例蒸馏成了一套即插即用的 Skills。</strong></p>
 
-<p align="center"><a href="README.md">English</a> · <strong>简体中文</strong> · <a href="#从任意阶段开始写作">写作阶段</a> · <a href="#安装">安装</a> · <a href="#三个常用请求">常用请求</a> · <a href="skills/top-paper/references/prompts.zh-CN.md">中文提示词</a></p>
+<p align="center"><a href="README.md">English</a> · <strong>简体中文</strong> · <a href="#从任意阶段开始写作">写作阶段</a> · <a href="#安装">安装</a> · <a href="#更新">更新</a> · <a href="#三个常用请求">常用请求</a> · <a href="skills/top-paper/references/prompts.zh-CN.md">中文提示词</a></p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-28613c" alt="MIT License"></a>
@@ -90,6 +90,20 @@ fi
 ```
 
 命令保留已有安装。系统不便使用符号链接时，也可以将整个 `top-paper` 文件夹复制到对应技能目录，保留原有文件。普通聊天中可直接提供[入口](skills/top-paper/SKILL.md)、所需阶段指南和相关材料。
+
+## 更新
+
+[最新稳定版](https://github.com/Jurio0304/Top-Paper-Skills/releases/latest) · [更新记录](skills/top-paper/CHANGELOG.md) · [升级指南](skills/top-paper/references/updates.md)
+
+**已安装的用户**可以在原来的论文工作区把下面这句话发给助手。旧版用户先升级一次，之后就能在使用时收到提醒。
+
+> 请检查我已安装的 `top-paper`，按 https://github.com/Jurio0304/Top-Paper-Skills 的升级指南更新到最新稳定版。保留本地修改和软链接，遇到冲突先列出差异，升级后告诉我新增了哪些功能。
+
+**订阅 GitHub 通知**。在[仓库首页](https://github.com/Jurio0304/Top-Paper-Skills)选择 **Watch → Custom → Releases**。旧版用户和很少打开技能的用户也能收到发布通知。
+
+**使用时提醒**。从 v1.0.0 起，助手在调用技能时最多每 7 天查询一次 GitHub，每个新版本只提醒一次。检查需要 Python 3、命令执行权限和网络连接，只读取公开版本信息，稿件和工作区内容保留在本地。离线时静默跳过，升级由你主动发起。
+
+设置环境变量 `PAPER_SKILLS_NO_UPDATE_CHECK=1` 可关闭自动检查。在已安装的 `top-paper` 目录运行 `python3 -B scripts/check_update.py --check` 可立即查看版本，保留当前安装。
 
 ## 三个常用请求
 

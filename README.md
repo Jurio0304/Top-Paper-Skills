@@ -6,7 +6,7 @@
 
 <p align="center"><strong>I distilled a wide range of real workflows from writing research papers with AI into a set of plug-and-play skills.</strong></p>
 
-<p align="center"><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="#start-writing-at-any-stage">Writing stages</a> · <a href="#install-locally">Installation</a> · <a href="#three-common-requests">Examples</a> · <a href="skills/top-paper/SKILL.md">Skill</a></p>
+<p align="center"><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="#start-writing-at-any-stage">Writing stages</a> · <a href="#install-locally">Installation</a> · <a href="#updates">Updates</a> · <a href="#three-common-requests">Examples</a> · <a href="skills/top-paper/SKILL.md">Skill</a></p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-28613c" alt="MIT License"></a>
@@ -88,6 +88,20 @@ fi
 ```
 
 The command preserves an existing installation. If symbolic links are unavailable, copy the whole skill directory into the corresponding skills folder, keeping existing files intact. For a regular chat, provide the [entry point](skills/top-paper/SKILL.md), the relevant stage guide and the material for that task.
+
+## Updates
+
+[Latest stable release](https://github.com/Jurio0304/Top-Paper-Skills/releases/latest) · [Changelog](skills/top-paper/CHANGELOG.md) · [Upgrade guide](skills/top-paper/references/updates.md)
+
+**Already installed?** Paste this into your assistant in the workspace where you use the skill. Older installations need this first upgrade to receive in-session reminders.
+
+> Check my installed `top-paper` against the latest stable release of https://github.com/Jurio0304/Top-Paper-Skills. Follow the repository’s upgrade guide to update it if a newer release is available. Preserve my local edits and links, flag any conflicts before replacing files, and summarize what changed.
+
+**Get notified on GitHub.** On the [repository page](https://github.com/Jurio0304/Top-Paper-Skills), choose **Watch → Custom → Releases**. This works even if you have an older copy or rarely use the skill.
+
+**Get a reminder while you work.** From v1.0.0, the assistant checks GitHub when you use the skill, at most once every seven days, and mentions each newer release once. This requires Python 3 and permission to run commands and access GitHub. It sends no paper or workspace content. Offline work continues quietly. Updates require your request.
+
+Set `PAPER_SKILLS_NO_UPDATE_CHECK=1` to turn off automatic checks. For an immediate check without installing, run `python3 -B scripts/check_update.py --check` from the installed `top-paper` directory.
 
 ## Three common requests
 
