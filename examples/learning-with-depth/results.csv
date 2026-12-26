@@ -1,0 +1,4 @@
+method,low_light_correct,low_light_total,daylight_correct,daylight_total
+RGB only,280,400,540,600
+Within-class shuffle,288,400,540,600
+Paired depth,312,400,546,600

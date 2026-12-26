@@ -1,0 +1,4 @@
+interface:
+  display_name: "Top Paper"
+  short_description: "Turn working research projects into papers and figures"
+  default_prompt: "Use $top-paper to trace my method, explain the core insight and design the first figure and decisive comparison."
