@@ -1,4 +1,4 @@
 interface:
   display_name: "Top Paper"
   short_description: "Turn working research projects into papers and figures"
-  default_prompt: "Use $top-paper to trace my implementation, draw distinct method figures with imagegen and suggest a decisive comparison."
+  default_prompt: "Use $top-paper to discuss my method and relevant figures with me, then commission independent Figure 1 designs and recommend one."

@@ -4,7 +4,7 @@ For each proposed display, write the question it answers and the comparison the 
 
 ## Choose the deliverable
 
-- **Motivation or mechanism.** For a new drawing, [trace the method and generate the images](../method-figures.md) directly with `imagegen`. Choose [distinct compositions](../method-figure-styles.md) for the same method, check each rendered path and recommend one for the intended slot. For a critique, local edit or editable PowerPoint request, work from the designated figure. See [example requests](../../assets/figure-prompts.md).
+- **Motivation or mechanism.** For a new main figure, [discuss the method and design with the author](../method-figures.md) and offer [paper examples](../method-figure-styles.md). Wait for agreement and the necessary materials before drafting image prompts or commissioning independent, complete alternatives. The lead reviews and recommends a version. For a critique, local edit or editable PowerPoint request, work from the designated figure. See [example requests](../../assets/figure-prompts.md).
 - **Measured result.** Follow [result figures](../result-figures.md) for chart selection, data binding, display at paper width and export. Use the source values for every plotted mark.
 - **Existing figure or supplement.** Start with the relevant panel, table, proof or caption below. Preserve approved surroundings and flag material changes to the main claim.
 

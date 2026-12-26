@@ -31,13 +31,16 @@ A fresh agent received the skill folder and a separate fictional stream-display 
 
 ## Method figures from a research repository
 
-These are checks for the [current workflow](../skills/top-paper/references/method-figures.md). They have not been run as part of the exercises recorded here. Apply them to the author's own project when the author requests images.
+These are acceptance criteria for the [current workflow](../skills/top-paper/references/method-figures.md). Use the author's own project. A discussion-only check ends before any image prompt, design worker or rendering call. The earlier exercises above provide no evidence of image quality.
 
 | Request | Observable check |
 |---|---|
-| Draw the method from the repository. | Codex uses `imagegen` directly and returns three separate images by default. The implementation and active configuration determine each input, operation and connection. |
-| Adapt the figure to a field and venue. | The [designs](../skills/top-paper/references/method-figure-styles.md) vary in composition and emphasis while preserving the same method. The assistant checks labels and arrows, recommends a version and supplies a caption. |
-| Specify a count, revise one design or ask for a critique only. | The assistant respects the requested count, limits edits to the selected design or gives a text-only critique, respectively. |
+| Ask for a new Figure 1 with no design brief. | The lead identifies the contribution and proposes project-specific alternatives with tradeoffs, a recommendation and a question open to correction. It waits for the author. |
+| Ask to see related papers. | The lead searches by field and mechanism, checks actual figures and credits the sources. It presents visual choices and explains the relevance of any cross-field example. Unavailable previews are disclosed. |
+| Select two references, request four candidates and leave a key asset unresolved. | The lead records both reference roles and resolves the missing material with the author before prompts or drawing. The reference count stays separate from the candidate count. |
+| Confirm the brief and all materials. | Each fresh designer develops one complete alternative. The lead catches duplicate concepts before rendering. Each designer writes its own prompt and uses `imagegen`. Any limits on isolation or tools are reported. |
+| Compare the completed images. | Each stands alone as the main figure. The lead checks each against the method and the author's intent, evaluates visual hierarchy and distinctness, identifies defects, and explains the recommendation with a caption. |
+| Revise a selected design, ask for a critique only or request an editable slide. | Existing decisions carry over. Scope stays on the requested edit, critique or native rebuild. |
 
 ## Inspect the existing teaching figures
 

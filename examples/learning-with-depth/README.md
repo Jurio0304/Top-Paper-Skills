@@ -32,13 +32,15 @@ The design supports an input constraint. Improved accuracy needs a baseline. Exp
 
 ### Draw a method figure from your own repository
 
-Open your research repository in Codex and ask for the images directly. Include the target venue and column width if you know them.
+Open your research repository in Codex. You can mention the target venue and column width if you know them.
 
-> $top-paper Trace the active configuration and code in my repository. Use `imagegen` to draw three distinct versions of the same method for my field and target venue. Keep the inputs, operations and dependencies consistent. Check each image against the code, recommend one for the paper and write its caption.
+> $top-paper Read my project, work with me on how Figure 1 should show what changes between training and deployment, then draw a few complete versions and recommend one for the paper.
 
-**如何选图**　默认会得到 3 张独立图片。看完整计算路径时，可以选流程总览。想解释某个算子时，可以选局部放大图。训练和推理使用不同信息时，可以把两条路径对齐，像上图一样突出部署时保留的输入。选定一版后，可按需让助手用原生对象重建可编辑 PPT。
+**如何讨论设计**　以上面的教学案例为例，先和 Codex 讨论读者最容易误解的地方。怎样一眼看出深度教师只在训练时提供监督，部署时学生只用 RGB？Codex 默认会从[顶会论文图库](https://topconf-paper-figure-gallery.cn/)检索本领域和跨领域的相似机制，核对原文后展示参考图。你可以选一张参考训练与部署的对齐方式，另一张参考监督箭头的画法。建议最多选 3 张，也可以不选。
 
-[Method figure workflow](../../skills/top-paper/references/method-figures.md) · [Styles by field and venue](../../skills/top-paper/references/method-figure-styles.md) · [中文出图与修改示例](../../skills/top-paper/assets/figure-prompts.md)
+**如何选图**　方案敲定、素材就绪后，各设计子代理在独立上下文中构思、写提示词，用 Codex 的 `imagegen` 各画一张完整的 Figure 1。默认给出 3 版，数量可指定。主线程会检查每版的科学准确性和视觉效果，尤其关注教师的监督箭头指向哪里、部署路径还保留哪些输入，再推荐一版。选定后可按需用原生对象重建可编辑 PPT。
+
+[Method figure workflow](../../skills/top-paper/references/method-figures.md) · [Choosing references and discussing the design](../../skills/top-paper/references/method-figure-styles.md) · [主方法图中文调用示例](../../skills/top-paper/assets/figure-prompts.md)
 
 ## Which experiment distinguishes the explanations?
 

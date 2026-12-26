@@ -1,6 +1,6 @@
 ---
 name: top-paper
-description: Turn research code, methods and results into a paper. Use for motivation and novelty, experiment design, bilingual drafting, generating method diagrams in multiple styles from a repository with imagegen, editable PowerPoint figures, data plots, appendices, editing and pre-submission review. 适用于提炼论文动机和核心思想、根据方法仓库直接生成多风格方法图与架构图、可编辑 PPT、结果绘图、双语写作和投稿返修。
+description: Turn research code, methods and results into a paper. Use for motivation and novelty, experiment design, bilingual drafting, collaborative Figure 1 design, independent method diagrams with imagegen, editable PowerPoint figures, data plots, appendices, editing and pre-submission review. 适用于提炼论文动机和核心思想、与作者讨论主方法图、选参考图、多风格架构图绘制、可编辑 PPT、结果绘图、双语写作和投稿返修。
 ---
 
 # Top Paper
@@ -11,7 +11,9 @@ Start with what the author wants to decide or deliver **this turn**. For a local
 
 Recover the current implementation and strongest comparable result. Trace one example through the nearest approach and this method. Use the [motivation guide](references/motivation.md) to identify the constraint, the changed decision and a competing explanation. Translate the chosen insight into the introduction, first figure and decisive experimental question. If results are pending, write the supported scientific content and keep predictions distinct from measured outcomes.
 
-When asked to **draw a method figure**, follow the [method figure workflow](references/method-figures.md). Trace the author's implementation, choose [styles for the audience and field](references/method-figure-styles.md) and use Codex `imagegen` directly. By default deliver **three separate images** of the same method and recommend one. Honor a specified count, style or format. Keep generation prompts internal. For planning, critique or prompt-only requests, stay within that scope. Rebuild editable PowerPoint figures on request. For measurements, [plot directly from the data](references/result-figures.md).
+For a **new main method figure**, follow the [Figure 1 workflow](references/method-figures.md). **Discuss the design with the author before writing any image prompt or generating images.** The lead traces the research idea, offers meaningful choices, asks open questions and brings [inspected paper figures](references/method-figure-styles.md) for selection. Recommend up to three references. Wait for the author's decisions and resolve missing materials. Then give each independent designer a fresh context and one complete Figure 1 to draw with `imagegen` (three alternatives by default). The lead reviews the images and recommends one.
+
+Respect requests for planning, critique, a prompt alone, a local edit or an editable PowerPoint. Keep measurements in the [data plotting workflow](references/result-figures.md).
 
 ## Choose the working stage
 

@@ -36,7 +36,7 @@ Install `top-paper` once. Start at the stage that answers your question. Ask for
 | [04 · Handoff](skills/top-paper/references/stages/04-handoff.md) | Can a writer without the repository take over? | A portable section brief with actual facts, decisions and a next prompt |
 | [05 · Story and layout](skills/top-paper/references/stages/05-story.md) | Which result deserves the first page? | Candidate explanations, a central insight and a plan for the paper |
 | [06 · Draft](skills/top-paper/references/stages/06-draft.md) | How should the paper unfold? | English prose, optional paragraph-aligned Chinese or manuscript-ready LaTeX |
-| [07 · Figures and appendix](skills/top-paper/references/stages/07-figures-appendix.md) | How can readers see the key operation and follow the experimental comparison? | Method diagrams in several styles, editable PowerPoint figures, data plots, supporting tables and derivations |
+| [07 · Figures and appendix](skills/top-paper/references/stages/07-figures-appendix.md) | How can readers see the key operation and follow the experimental comparison? | Complete alternative designs for Figure 1, editable PowerPoint figures, data plots, supporting tables and derivations |
 | [08 · Edit and merge](skills/top-paper/references/stages/08-edit.md) | What changes when we add a baseline or lose a page? | Scoped edits, updated comparisons, terminology and references |
 | [09 · Independent review](skills/top-paper/references/stages/09-review.md) | Is the evidence hard to find or actually missing? | A fresh reading, a technical check and specific repairs ordered by impact |
 | [10 · Delivery](skills/top-paper/references/stages/10-delivery.md) | Did the revision fulfill our commitments? | A version-specific check of the manuscript, supporting files and open work |
@@ -91,19 +91,23 @@ The command preserves an existing installation. If symbolic links are unavailabl
 
 ## Three common requests
 
-Use `$top-paper` in Codex or `/top-paper` in Claude Code. The second example uses Codex’s built-in `imagegen` to generate images directly.
+Use `$top-paper` in Codex or `/top-paper` in Claude Code. The second example uses Codex’s built-in `imagegen`.
 
 ### 1. Plan a paper from a research project
 
 > $top-paper Read my project, summarize the motivation and main contributions, and give me a step-by-step writing plan with a paper outline.
 
-### 2. Generate method diagrams in different styles from your code
+### 2. Design Figure 1 for your method
 
-> $top-paper Read the code and active configuration in this repository to identify the key innovation. Use `imagegen` to draw three versions of the same method, each with a different layout and style suited to my field and target venue. Check the labels and arrows against the code. Recommend one version for the paper, explain your choice and write its caption.
+> $top-paper Read my project, work with me on what Figure 1 should explain and how it should look, then draw a few complete versions of the method diagram and recommend one for the paper.
 
-The default is **three separate images**. You can specify the number and style. For a machine learning conference, a close-up of the key operator can show how it transforms the input representation. For a biomedical journal, a diagram can trace observations through to the predicted outcome and show which inputs are available at prediction time. Once you pick a version, you can ask for an editable PowerPoint reconstruction.
+Codex checks your central claim against the code, active configuration and results. It suggests what readers should notice first and discusses your visual preferences and any open questions with you.
 
-[Method figure workflow](skills/top-paper/references/method-figures.md) · [Styles by venue and field](skills/top-paper/references/method-figure-styles.md) · [Editable PowerPoint example](examples/learning-with-depth/README.md)
+By default, Codex searches the [paper figure gallery](https://topconf-paper-figure-gallery.cn/) for similar mechanisms in your field and others. It checks the figures against the original papers and shows them to you. You can skip references or pick a few (ideally up to three) for layout, the depiction of a key operation or color.
+
+Once you agree on the design and the materials are ready, each design subagent works in a fresh context to develop its own composition, write the prompt and draw a complete Figure 1 with `imagegen`. You get **three alternatives** by default and can request a different number. Back in the main conversation, Codex reviews each version for scientific accuracy and visual appeal, explains its recommendation and can rebuild your choice as an editable PowerPoint slide.
+
+[Method figure workflow](skills/top-paper/references/method-figures.md) · [Choosing references and discussing the design](skills/top-paper/references/method-figure-styles.md) · [Editable PowerPoint example](examples/learning-with-depth/README.md)
 
 ### 3. Run a simulated review
 
@@ -113,7 +117,7 @@ The default is **three separate images**. You can specify the number and style. 
 
 ## Reusable templates
 
-[Motivation and first figure](skills/top-paper/assets/story-sheet.md) · [Requests for drawing and revising method figures (Chinese)](skills/top-paper/assets/figure-prompts.md) · [Experiment brief](skills/top-paper/assets/experiment-brief.md) · [Evidence ledger](skills/top-paper/assets/evidence-ledger.md) · [Writing handoff](skills/top-paper/assets/handoff.md) · [Reader brief](skills/top-paper/assets/reader-brief.md) · [Delivery record](skills/top-paper/assets/delivery.md)
+[Motivation and first figure](skills/top-paper/assets/story-sheet.md) · [Example requests for method figures (Chinese)](skills/top-paper/assets/figure-prompts.md) · [Experiment brief](skills/top-paper/assets/experiment-brief.md) · [Evidence ledger](skills/top-paper/assets/evidence-ledger.md) · [Writing handoff](skills/top-paper/assets/handoff.md) · [Reader brief](skills/top-paper/assets/reader-brief.md) · [Delivery record](skills/top-paper/assets/delivery.md)
 
 ## When real reviews arrive
 

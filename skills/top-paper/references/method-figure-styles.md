@@ -1,46 +1,42 @@
-# Choosing method figure styles
+# Finding and discussing visual references
 
-Choose the **audience** for the amount of explanation, the **field** for the objects to draw and the **method** for the connections. Apply all three to every candidate. Use the author's figure slot, style choices and inspected references first. If the venue is open, infer the likely reader from the contribution and state the assumption briefly.
+Use this during the [lead's design conversation](method-figures.md), before any generation prompt. Study how a figure makes a claim visible. A conference name alone leaves the composition, density and visual language open.
 
-## Fit the reader and page
+## Find precedents worth seeing
 
-These are design options. For submission, check the actual template and current venue rules on generated artwork, disclosure and file formats before treating a candidate as final.
+1. **Start with the author's material.** Inspect supplied drawings, previously liked figures, rejected versions and the intended page slot. Identify what the author liked or rejected and whether it applies here. Respect a request to use only supplied material or stay offline.
+2. **Search the [Top-Conf Figure Gallery](https://topconf-paper-figure-gallery.cn/)** by default. Run separate searches for the research problem and for the key operation or relationship. A representation shared across conditions can have a useful precedent in a different field. For a language task with several plausible outputs, also look for ways other disciplines depict uncertainty or decisions over sets. Use public terms, keep unpublished material private, and leave manuscript uploads and third-party generation services out of the search.
+3. **Broaden deliberately.** Try synonyms or a different venue. The gallery's `conceptual`, `framework`, `architecture` and `pipeline` tags describe visual functions. Treat them as search filters. Where the gallery has little field coverage, look at original papers from the target community, including biomedical or specialist journals. Keep a cross-field example only if the author can see a useful transferable relationship.
+4. **Inspect actual figures.** Open the gallery entry and check the figure against the original paper and caption. Look at the whole image first, then the mechanism at readable scale. Record title, venue, year, source link and the figure or page if verified. A gallery entry can feature a later figure. Skip unverified candidates and near-duplicates. Rankings, thumbnails without context and titles alone cannot establish fit.
 
-| Intended reader | Visual approach | What the eye should find first |
-|---|---|---|
-| Computer science conference, e.g. NeurIPS, ICML, ICLR, CVPR or ACL | Compact aligned path, light phase grouping, dark connectors, short operation labels. Spend the strongest accent on the changed step. | Where information changes and what reaches the output |
-| Specialist journal, e.g. TPAMI or TMI | A clean overview keyed to a larger mechanism panel. Repeat identifiers across scales, align comparable branches and use equation-consistent notation. | How the key operation works and where it fits |
-| Broad scientific journal, e.g. Nature or Science | Lead with the system or phenomenon in flat scientific illustration. Use thin leader lines and whitespace. Give each lettered panel one role, moving from context to mechanism to readout. | What is observed, what the method does to it and what it predicts |
+### If the gallery needs JavaScript
 
-At narrow width, stack stages or enlarge a single focal object and shorten labels. At full width, align related paths across the page. Use a consistent visual key for repeated components. Reinforce color with shape, line treatment or a direct label. Keep captions and venue names outside the artwork.
+The [public index](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/blob/main/data/figures.json) is searchable without sending project text to the gallery. With Python 3, run the optional [metadata search](../scripts/find_figure_references.py) from the installed skill directory. Replace the sample terms with the project's field and a mechanism. Run separate quoted queries together.
 
-## Choose objects that explain the method
+```sh
+python3 scripts/find_figure_references.py "neural decoding" "in-context learning" --limit 4
+```
 
-| Field or mechanism | Useful visual choices | Scientific boundary |
-|---|---|---|
-| Pure ML, optimization or theory | Open computation graph with explicit operators, a before/after representation pair or successive states on a time axis. Emphasize the changed dependency. | Label dimensions only when known. Distinguish a shared weight from data flow and a concept sketch from a measured trajectory. |
-| Vision, geometry or multimodal learning | Aligned views of the same subject, patch grids, modality lanes meeting at the actual fusion point or a shared viewpoint across transforms. | Keep identity and coordinates consistent. Preserve real outputs and masks whenever they serve as evidence. |
-| Language, retrieval or agents | Follow a short allowed span through token groups, retrieved context or a tool exchange. Pair an input strip with its changed representation. | Separate context from targets. Show a return path and exit only for a real loop. |
-| Biomedical or clinical AI | Simplified source illustration, observation modality, computation and predicted endpoint. For longitudinal work, align visits and mark the prediction time. For a cohort question, use a separate inclusion and grouping flow. | Separate observed data, estimates and outcomes. Keep future observations out of prediction. Use verified records for counts and clinical evidence. |
-| Neural decoding or physiological signals | Align the recording schematic, channel-by-time grid, available window and decoded output. Mark the decision time when timing matters. | Keep sensor space distinct from learned features. Source waveforms from recordings and distinguish offline alignment from online access. |
-| Biological mechanism | Place simplified entities in their relevant spatial compartments. Use a keyed close-up for a change of scale and distinguish relation types with labeled marks. | Draw only supported relations. A model association alone supplies no biological causal arrow. |
-| Systems, robotics or online processing | Separate actors or devices into lanes. Follow messages across boundaries or show the sensing, decision and feedback cycle with ordered states. | Distinguish control from payload, and current state from subsequent updates. |
+The helper reads the public JSON index once and matches title words locally. For offline search add `--index /path/to/figures.json`. Results are leads per query, including links to the gallery, image and original paper. If a gallery link redirects to the homepage, use the original paper or image link. Inspect the relevant visual before recommending it. Use existing browser or repository tools if Python is unavailable. If no examples can be viewed, say so, offer accessible sources or author-provided figures, and let the author decide whether to proceed without references.
 
-For a hybrid project, combine only the parts that meet at a verified interface. In biomedical AI, a specialist ML audience may need the operator at center with the measurement as input. A clinical audience may need observation timing and the predicted endpoint at center with the same operator in a keyed inset.
+## Invite a real visual decision
 
-## Make the set worth comparing
+Present a short, numbered selection, usually two or three genuinely distinct figures. Show an allowed preview where possible or a direct, usable link to each figure alongside its paper. For each one explain what the eye sees first, **one transferable design idea**, how that idea would express this project's method, and what could mislead if copied. Include a recommendation and its tradeoff. A list of paper titles alone leaves the author to do the design work.
 
-Pick complementary treatments that fit the same field and page. Start with the clearest overview, then choose alternatives that explain the hardest part in different ways. Each image should stand alone. Vary at least two of **reading order, visual representation, grouping and focal scale**. If two plans would look identical in grayscale at thumbnail size, change one before generating.
+Ask which elements to adopt, avoid or combine. Recommend selecting **at most three reference figures in total**, including any supplied by the author. Zero is fine. If many are proposed, help prioritize them. Record separate roles such as layout, visual treatment of an operator, or color semantics. The number of selected sources is independent of the number of final candidates. Preserve attribution in the design notes and create original artwork. An example contributes no scientific fact to the current method.
 
-| Treatment | Composition and visual detail |
-|---|---|
-| Minimal computation graph | Follow the input through real splits and merges. Use an open white field, charcoal right-angle connectors, small operator symbols and one high-contrast accent on the changed path. |
-| Illustrated mechanism | Make the transformed object the largest element. Arrange token strips, feature grids or simplified structures around it with pale grouping fills. Tie a small overview to the enlargement with a fine leader without an arrowhead. |
-| Aligned comparison | Place verified phases or conditions in parallel lanes. Align shared objects, mute common operations and highlight the first divergence with a label and a distinct outline. |
-| Scientific overview | Anchor the page with a flat illustration of the system or measurement context. Use sparse direct labels and smaller lettered panels for the mechanism and readout, with consistent silhouettes across scales. |
-| State sequence | Repeat a common frame or coordinate system across ordered states. Mark the changing object at each step, annotate the transition between frames and separate later feedback from the current decision. |
+For instance, ask a question grounded in the actual visible difference between two references.
 
-For a fixed style, preserve its visual conventions across layouts. Never add a comparator, sensor, clinical setting or feedback loop just to diversify the set. Return to [generation and inspection](method-figures.md).
+> A 图通过逐级收窄的模块展示压缩，读者能一眼看到层级。B 图让同一个样本贯穿前后两种决策，更容易看出旧方法丢掉了什么。你希望主图先讲清哪一点？也可以只借用 A 的层级关系。图里还有哪个机制必须展开，或者哪种画法你希望避开？
+
+## Decide which details deserve space
+
+- Let the overall geometry convey a research idea. A shared object can anchor several views. Changes of scale, alignment or grouping can show what is retained or lost. A figure should remain identifiable as this method when its name is covered.
+- Give the central operation enough internal structure for a reader to infer how it works. A distribution, a preserved subset, a contrast on the same input or an objective may be more useful than several extra module labels. Keep implementation-only settings outside the main figure unless they define the method.
+- Choose the visual vocabulary from the scientific objects. For biological and neural work, separate the observed signal, the algorithm's representation and the estimate. For learned systems, distinguish information, supervision and parameter updates. Preserve temporal availability and causal limits.
+- Follow approved print constraints. Let the figure's content determine aspect ratio, focal scale, type, color and reading direction when the author leaves them open. Do not force one conference template across projects.
+
+Return the author's decisions and material status to the [lead](method-figures.md) before independent design begins.
 
 ## Open-source design references
 
