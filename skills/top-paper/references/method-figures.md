@@ -1,32 +1,34 @@
-# Method figures · from implementation to editable PowerPoint
+# Method figures from the author's repository
 
-Use for a method overview, diagram prompt, reference-image review or editable rebuild. Match the requested stopping point. A prompt-only task ends with copyable prompts. For a requested PowerPoint, deliver the editable file when tools permit. An author can bring an existing reference or go directly from an agreed diagram specification to native objects.
+For a new overview, architecture or mechanism figure, generate **three independent images** unless the author specifies a count or lists the exact variants. “Figure 1” identifies the slot. With a single style preference, vary the composition within that style. For an edit, work only on the designated version. For an outline, critique, text-only prompt or skill maintenance, skip image generation.
 
-## Establish what the figure must teach
+## Trace the method once
 
-Start with the unresolved question in the introduction and the exact operation that addresses it. Write one sentence the reader should be able to repeat. Decide what kind of figure will teach it.
+1. Identify the author's target project and version. Read the active entry points, resolved configuration and relevant model, training and inference code. Use the manuscript, equations and caption for terminology. Follow one input through the enabled path, including any branch that exists only during training. A static trace usually suffices.
+2. State the one operation or decision the reader should remember. Keep a local record of the essential nodes, exact labels and each connection's **source, destination, direction, payload and phase**. Distinguish computation, supervision, parameter sharing, gradients and time. Note the most plausible wrong connection and explicitly exclude it from every version.
+3. Resolve discrepancies against the target version. If the author supplied a specification alone, draw from it and identify that basis. If the source or a consequential choice is missing, ask only for that detail. Never substitute a bundled demo, fictional case or another project for the author's method.
 
-| Reader needs to see | Composition | Easy mistake to catch |
-|---|---|---|
-| Why an existing decision loses information | Same input, two aligned paths, mark the first divergence | Different inputs make the contrast ambiguous |
-| Where an auxiliary signal goes | Training path above a shorter deployment path, shared positions for reused modules | A teaching signal appears to enter the deployed predictor |
-| When a state update happens | Unroll two steps and separate the prediction from the subsequent update | A future observation reaches the current prediction |
-| How one block transforms a representation | Overview plus one close-up keyed to the same block | An inset looks like an extra step in the forward pass |
+## Generate the alternatives directly
 
-Trace a real input through the active method or confirmed specification. For each edge record its **source, destination, payload, phase and direction**. Separate activations, supervision, gradients, parameter sharing and timeline. A latent variable in an explanation may have no executable path. Draw an unobserved quantity only if the figure makes its conceptual status explicit. Record exact public labels, symbols and spelling. Keep the private evidence map outside the image prompt.
+Choose [compositions for the audience and field](method-figure-styles.md). Use the target slot's aspect ratio, manuscript language and approved visual references. Keep the scientific claim, labels, input availability and dependencies fixed. A reference may supply layout or appearance. Only verified method evidence can supply a new connection.
 
-## Codex to ChatGPT to PowerPoint
+Use Codex `imagegen` with the built-in `image_gen` tool, **one call per candidate**. Compose each request internally from the shared facts, its own reading order and visual treatment, verbatim labels, line meanings and forbidden connections. Request one complete, stand-alone figure per call. A figure can contain several panels. Keep alternative designs in separate files. Proceed directly to images without a prompt handoff, browser step or style approval unless requested.
 
-1. **Codex prepares the prompt.** Translate the edge list into visual groups. Specify the target aspect ratio from the figure slot, shortest viable labels, alignment anchors, color roles, branch points and forbidden connections. Assign each permitted reference a role such as layout, palette or scientific content. A style example contributes no new component. Use the [prompt kit](../assets/figure-prompts.md).
-2. **The author generates a reference in ChatGPT.** In the author's usual workflow they select the material to share and ask the image model for a composition. Keep confidential material local unless sharing is authorized. A stylized input may illustrate a schematic. Preserve the original observations when the panel is evidence. Keep measurements and curves in the [data plotting workflow](result-figures.md).
-3. **Review the reference.** Read each route with a fingertip from input to output. Check that branches reach the correct loss, forward and update arrows differ, gradients stop at the intended boundary, and math matches the source. Repair a scientific error even if the composition is beautiful. Give a focused revision prompt for the affected region. Preserve what the author selected.
-4. **Rebuild editable elements.** Use a slide sized to the intended crop. Lay down common guides, then native shapes, text boxes, connectors and arrowheads. Group components by meaning and name them for later editing. Retain editable math where supported. If equations or original observations remain as embedded objects, list them and retain the source. A background screenshot with overlaid labels does not satisfy a fully editable request.
-5. **Hand back a usable asset.** Supply the PPTX, a publication PDF, a preview, and a short caption. If the author wants a prompt for a later rebuild, supply that prompt and the required inputs instead. State which parts remain rasterized or untested.
+Send only permitted schematic content. Keep source paths, private code, identifiers and raw participant records local. Preserve original observations in evidence panels. Reserve space for real scans, traces, examples or [data plots](result-figures.md) and place the verified originals during assembly. Never generate measurements or plausible substitutes for observed evidence.
 
-## Visual craft and acceptance
+If the tool is unavailable or a call fails, return any successful candidates and identify the gap. CLI generation requires explicit opt-in and a configured API key. Keep the built-in route free of key setup. Supply a text prompt only on request.
 
-Use the same hue and shape for a component everywhere it appears. Reserve the accent for the path that explains the contribution. Give supporting objects quieter strokes. Use grouping and whitespace before drawing more containers. Use line style or labels as well as color. Align repeated inputs and let the short deployment path make the missing branch visually obvious.
+## Inspect and deliver
 
-View the rendered figure at the real column width with its caption. Check the smallest label, arrowheads, font substitutions and neighboring panels. Verify object-level editability by inspecting the source or selecting representative text and connectors. Check whether connections follow a moved node if that behavior is required. An editable line may have fixed endpoints. Keep the distinction explicit. Recheck only the affected neighborhood after a local change.
+- Inspect each rendered image. Follow every essential edge in both the figure and the implementation. Check junctions, arrowheads, loss targets, gradient stops, update order, symbols and spelling. Check label size, contrast, cropping and panel order at the intended width. Disclose any unverified fit.
+- Repair a specific defect with a focused image edit. Inspect a local edit target with `view_image` first. Preserve the accepted layout and unaffected paths, then recheck the changed region. Flag unresolved errors and exclude affected drafts from the recommendation.
+- Show each candidate with a short style name and its reading advantage. Recommend the clearest accurate version for the target audience and give a concise caption.
+- For project work, save every requested variant to the author's chosen location, the project's existing figure directory or, by default, `figures/`. Use distinct names such as `method-overview-v1.png` and preserve existing figures and manuscript references unless replacement is requested. Link only files actually saved. For previews, show images inline. If the host exposes only inline images, show them and flag the missing local copies.
 
-> 请给我两份材料，一份是可以发给图像模型的英文构图提示，一份是收到参考图后用来复刻可编辑 PPT 的指令。图里的每个模块和箭头都要能对应到现有实现。本轮只给提示词。
+## Editable PowerPoint on request
+
+Start from a selected design, a supplied reference or the verified method itself. A native-only request can go straight to editable objects. Size the slide to the intended crop. Rebuild text, modules, symbols and connectors separately, group by function and name the groups. Keep math editable where supported. Retain original observations and list raster exceptions. A flattened image inside a slide or PDF remains a bitmap.
+
+Deliver the PPTX, PDF, preview and caption. Check representative text and connector objects as well as the rendered paths. If the author needs attached endpoints, verify that moving a node moves its connectors and report any untested behavior.
+
+[中文调用示例](../assets/figure-prompts.md)

@@ -1,6 +1,6 @@
 ---
 name: top-paper
-description: Turn research code, methods and results into a paper. Use for motivation and novelty, experiment design, bilingual drafting, method diagram prompts, editable PowerPoint figures, data plots, appendices, editing and pre-submission review. 适用于从项目提炼论文动机和核心思想、科研绘图与可编辑 PPT、双语写作和投稿返修。
+description: Turn research code, methods and results into a paper. Use for motivation and novelty, experiment design, bilingual drafting, generating method diagrams in multiple styles from a repository with imagegen, editable PowerPoint figures, data plots, appendices, editing and pre-submission review. 适用于提炼论文动机和核心思想、根据方法仓库直接生成多风格方法图与架构图、可编辑 PPT、结果绘图、双语写作和投稿返修。
 ---
 
 # Top Paper
@@ -11,7 +11,7 @@ Start with what the author wants to decide or deliver **this turn**. For a local
 
 Recover the current implementation and strongest comparable result. Trace one example through the nearest approach and this method. Use the [motivation guide](references/motivation.md) to identify the constraint, the changed decision and a competing explanation. Translate the chosen insight into the introduction, first figure and decisive experimental question. If results are pending, write the supported scientific content and keep predictions distinct from measured outcomes.
 
-For a method diagram, follow the [method figure workflow](references/method-figures.md). Return [copyable prompts](assets/figure-prompts.md) when the author wants to generate a reference in ChatGPT. When they supply a reference for an editable PowerPoint, reconstruct native objects and verify the paths. For a quantitative figure, [plot directly from the data](references/result-figures.md). The same visual vocabulary can connect both kinds of figure.
+When asked to **draw a method figure**, follow the [method figure workflow](references/method-figures.md). Trace the author's implementation, choose [styles for the audience and field](references/method-figure-styles.md) and use Codex `imagegen` directly. By default deliver **three separate images** of the same method and recommend one. Honor a specified count, style or format. Keep generation prompts internal. For planning, critique or prompt-only requests, stay within that scope. Rebuild editable PowerPoint figures on request. For measurements, [plot directly from the data](references/result-figures.md).
 
 ## Choose the working stage
 
@@ -25,7 +25,7 @@ Read only the guides needed for the request. The numbers describe a useful order
 | A new chat, another model or a coauthor | [4 · Handoff](references/stages/04-handoff.md) | Self-contained facts, fixed decisions, next prompt and return format |
 | A working method, results or a changing thesis | [5 · Story and layout](references/stages/05-story.md) | Research motivation, central insight, first figure and paper layout |
 | A section, a blank page or a bilingual draft | [6 · Draft](references/stages/06-draft.md) | Manuscript prose in the requested format, with author questions kept separate |
-| A plot, supplement or derivation | [7 · Figures and appendix](references/stages/07-figures-appendix.md) | Diagram, data plot, panel-to-table map, appendix or proof |
+| A method figure, plot, supplement or derivation | [7 · Figures and appendix](references/stages/07-figures-appendix.md) | Method figure variants, data plot, panel-to-table map, appendix or proof |
 | A passage, page limit, new baseline or TeX merge | [8 · Edit](references/stages/08-edit.md) | Scoped revision with affected numbers, terms and cross-references reconciled |
 | A skeptical read before submission | [9 · Independent review](references/stages/09-review.md) | Reader-visible blockers, evidence checks and prioritized repairs |
 | A submission, journal revision, final copy or reuse | [10 · Delivery](references/stages/10-delivery.md) | Version-specific package, commitment check or adaptation for a new audience |
