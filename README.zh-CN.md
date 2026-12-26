@@ -36,7 +36,7 @@
 | [04 交接写作](skills/top-paper/references/stages/04-handoff.md) | 下一个助手看不到本地仓库，怎样接着写？ | 可离线使用的章节材料、已确认内容、待核项和下一轮提示 |
 | [05 主线与布局](skills/top-paper/references/stages/05-story.md) | 一堆实验里，什么值得放在第一页？ | 动机与核心洞察、候选主线比较、正文与附录分工 |
 | [06 分节起草](skills/top-paper/references/stages/06-draft.md) | 方法和结果确定后，怎样组织整篇论文？ | 英文正文、按段对应的中文核对稿或可合入的 LaTeX |
-| [07 图表与附录](skills/top-paper/references/stages/07-figures-appendix.md) | 读者如何从图中找到原始比较？ | 方法图提示词、可编辑 PPT、数据图、附表与推导 |
+| [07 图表与附录](skills/top-paper/references/stages/07-figures-appendix.md) | 怎样画清方法的关键一步，让读者看懂实验对照？ | 多种风格的方法图、可编辑 PPT、数据图、附表与推导 |
 | [08 精修与合稿](skills/top-paper/references/stages/08-edit.md) | 新结果改了排名，哪些地方需要跟着改？ | 局部替换稿、更新后的比较、篇幅与引用检查 |
 | [09 模拟审稿](skills/top-paper/references/stages/09-review.md) | 读者没找到证据，还是论文本身缺对照？ | 独立阅读意见、技术核验、按影响排序的具体修改 |
 | [10 投稿与返修](skills/top-paper/references/stages/10-delivery.md) | 清稿、带修改稿、附录和实际承诺是否一致？ | 按轮次整理的交付清单、落实位置和待办事项 |
@@ -93,17 +93,19 @@ fi
 
 ## 三个常用请求
 
-下面的提示词可以直接发给 Codex。在 Claude Code 中，把开头的 `$top-paper` 换成 `/top-paper`。
+在 Codex 中用 `$top-paper`，在 Claude Code 中用 `/top-paper`。第 2 个示例使用 Codex 内置的 `imagegen` 直接出图。
 
 ### 1. 根据研究项目规划论文写作
 
 > $top-paper 请通读我的研究项目，结合代码和实验结果，提炼研究动机、核心思想和主要贡献。给我一份论文大纲和分阶段写作计划，说明先写什么、每节怎么展开、还需要准备哪些实验和图表。
 
-### 2. 根据项目生成方法图提示词
+### 2. 根据代码仓库直接生成多种风格的方法图
 
-> $top-paper 请根据我的方法实现，设计一张能突出核心思想的论文方法图。先说明推荐的构图，再给我一段可以直接发给 ChatGPT 图像模型的英文绘图提示词。
+> $top-paper 请读当前仓库的代码和实际配置，找出最能体现创新的那一步。结合我的研究领域和目标会刊，用 `imagegen` 直接画出同一方法的 3 个版本，每版采用不同的构图和风格。逐张检查标签和箭头是否符合实现，推荐最适合正文的一版，说明理由并配上图注。
 
-[绘图提示词模板](skills/top-paper/assets/figure-prompts.md) · [绘图示例与可编辑 PPT](examples/learning-with-depth/README.md)
+默认生成 **3 张独立图片**，也可以指定数量和风格。比如，面向机器学习顶会时，可以放大关键算子，展示它如何改变输入表示。面向生物医学期刊时，可以从观测来源画到预测终点，标出模型在预测时能用到哪些信息。选定一版后，还可以让助手将它重建为可编辑 PPT。
+
+[方法图生成流程](skills/top-paper/references/method-figures.md) · [按会刊与领域选风格](skills/top-paper/references/method-figure-styles.md) · [可编辑 PPT 示例](examples/learning-with-depth/README.md)
 
 ### 3. 调用子代理模拟审稿
 
@@ -113,7 +115,7 @@ fi
 
 ## 可复制的模板
 
-[动机与首图](skills/top-paper/assets/story-sheet.md) · [绘图提示词](skills/top-paper/assets/figure-prompts.md) · [实验任务单](skills/top-paper/assets/experiment-brief.md) · [证据表](skills/top-paper/assets/evidence-ledger.md) · [写作交接单](skills/top-paper/assets/handoff.md) · [独立审阅任务](skills/top-paper/assets/reader-brief.md) · [投稿交付单](skills/top-paper/assets/delivery.md)
+[动机与首图](skills/top-paper/assets/story-sheet.md) · [方法图生成与修改示例](skills/top-paper/assets/figure-prompts.md) · [实验任务单](skills/top-paper/assets/experiment-brief.md) · [证据表](skills/top-paper/assets/evidence-ledger.md) · [写作交接单](skills/top-paper/assets/handoff.md) · [独立审阅任务](skills/top-paper/assets/reader-brief.md) · [投稿交付单](skills/top-paper/assets/delivery.md)
 
 ## 和 Rebuttal-Skills 怎样衔接
 
